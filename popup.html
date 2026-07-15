@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Duplicate Tab Guard</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header>
+      <div>
+        <p class="eyebrow">Tab cleanup</p>
+        <h1>Duplicate Tab Guard</h1>
+      </div>
+    </header>
+
+    <main>
+      <section id="summary" class="summary" aria-live="polite">
+        <strong id="count">Scanning…</strong>
+        <span id="detail">Checking open tabs</span>
+      </section>
+
+      <ul id="groups" class="groups" aria-label="Duplicate tab groups"></ul>
+      <p id="empty" class="empty" hidden>No duplicate web pages are open.</p>
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <button id="close-button" class="close-button" type="button" disabled>
+        Close newer duplicates
+      </button>
+      <p class="footnote">The oldest observed tab in each group is kept.</p>
+      <p class="privacy-note">
+        Open-tab addresses are compared locally. No browsing data leaves your browser.
+        <a
+          href="https://github.com/niletronics/DuplicateTabGuard/blob/main/PRIVACY.md"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Privacy</a>
+      </p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

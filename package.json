@@ -1,0 +1,17 @@
+{
+  "name": "duplicate-tab-guard",
+  "version": "1.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-reporter=spec",
+    "test:e2e": "node tests/e2e-chromium.mjs",
+    "test:release": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-release.ps1",
+    "test:all": "npm test && npm run test:e2e && npm run test:release",
+    "icons": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-icons.ps1",
+    "store-assets": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/generate-store-assets.ps1",
+    "screenshots": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/capture-store-screenshots.ps1",
+    "release": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-release.ps1",
+    "source-archive": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build-source-archive.ps1"
+  }
+}
